@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct Chat_BoyAppApp: App {
+    @StateObject var auth = AuthViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(auth)
         }
     }
 }
